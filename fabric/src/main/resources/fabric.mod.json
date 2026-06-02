@@ -5,7 +5,7 @@
   "name": "Memory Leak Fix",
   "description": "A mod which fixes multiple memory leaks, both client-side & server-side",
   "authors": [
-    "FX - PR0CESS"
+    "m4ssive"
   ],
   "contact": {
     "homepage": "https://github.com/fxmorin/memoryleakfix",
@@ -25,7 +25,8 @@
     "memoryleakfix-fabric.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.15.0"
+    "fabricloader": ">=0.15.0",
+    "minecraft": ">=1.20.5"
   },
   "custom": {
     "mc-publish": {

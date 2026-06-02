@@ -7,7 +7,7 @@ license = "LGPL-2.1-only"
 modId = "memoryleakfix"
 version = "${version}"
 displayName = "Memory Leak Fix"
-authors = "FX - PR0CESS"
+authors = "m4ssive"
 description = '''
 A mod which fixes multiple memory leaks, both client-side & server-side
 '''

@@ -26,12 +26,8 @@ public abstract class Minecraft_targetClearMixin {
 
 
     @Inject(
-            method = "updateScreenAndTick",
-            at = @At(
-                    value = "INVOKE",
-                    target = "Lnet/minecraft/client/Minecraft;runTick(Z)V",
-                    shift = At.Shift.BEFORE
-            )
+            method = "runTick",
+            at = @At("HEAD")
     )
     private void memoryLeakFix$resetTarget(CallbackInfo ci) {
         this.crosshairPickEntity = null;

@@ -128,3 +128,5 @@ bin/
 # Don't show my terrible icon design
 large-icon.png
 .profileconfig.json
+
+test_servers/

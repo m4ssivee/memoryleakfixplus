@@ -72,7 +72,7 @@ processResources {
         mcVersion = "[1.15.2,1.16.5]"
         forgeVersion = "[31.2.44,)"
     } else {
-        mcVersion = "[1.17,)"
+        mcVersion = "[1.20.5,)"
         forgeVersion = "[37,)"
     }
     
@@ -89,7 +89,7 @@ shadowJar {
     exclude "architectury.common.json"
 
     configurations = [project.configurations.shadowCommon]
-    classifier "dev-shadow"
+    archiveClassifier.set("dev-shadow")
 
     relocate("com.llamalad7.mixinextras", "ca.fxco.memoryleakfix.mixinextras")
     mergeServiceFiles() // Very important!
@@ -98,11 +98,11 @@ shadowJar {
 remapJar {
     input.set shadowJar.archiveFile
     dependsOn shadowJar
-    classifier null
+    archiveClassifier.set((String) null)
 }
 
 jar {
-    classifier "dev"
+    archiveClassifier.set("dev")
 }
 
 sourcesJar {
